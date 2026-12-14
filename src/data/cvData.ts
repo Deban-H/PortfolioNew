@@ -165,7 +165,7 @@ export const RESEARCH_PAPERS: ResearchPaper[] = [
     period: 'Feb 2026 – May 2026',
     authors: 'Debanjana Barua, Dr. Sumana De',
     institution: 'KIIT',
-    status: 'Under review, IEEE publications',
+    status: 'Accepted, IEEE publications',
     category: 'ai-safety',
     summary:
       'Proposed DEBANAS, a seven-layer verify-then-generate architecture with formal algorithms and a phased implementation roadmap to prevent hallucination, prompt manipulation, and miscalibrated certainty in large language models.',
@@ -209,7 +209,7 @@ export const RESEARCH_PAPERS: ResearchPaper[] = [
     period: 'Aug 2026 – Dec 2026',
     authors: 'Debanjana Barua, Monali Gupta, Dr. Krishna Chakravarty',
     institution: 'KIIT',
-    status: 'Submitted to an IEEE publications',
+    status: 'Under Review, IEEE publications',
     category: 'clinical-ml',
     summary:
       'Developing interpretable, clinically calibrated survival and recurrence-prediction models spanning nine distinct cancer cohorts using SHAP and LIME attribution.',
