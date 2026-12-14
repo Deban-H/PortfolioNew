@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Debanjana (Hridi) Barua — My Portfolio</title>
+    <meta
+      name="description"
+      content="Debanjana (Hridi) Barua — My Portfolio: multi-agent systems research, trustworthy AI, UK registered patent design, internships, engineering projects, and playable 2D games."
+    />
+    <meta property="og:title" content="Debanjana (Hridi) Barua — My Portfolio" />
+    <meta
+      property="og:description"
+      content="Explore my first-author AI research, live multi-agent coordination simulator, UK registered patent, internships, and three playable 2D games."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[#0E0718] text-[#FDF4FF] antialiased selection:bg-[#EC4899]/30 selection:text-white">
+    <div id="root">
+      <div style="min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center;font-family:system-ui,-apple-system,sans-serif;color:#FDF4FF;background:#0E0718;">
+        <p style="font-size:18px;font-weight:600;margin:0 0 8px 0;">Debanjana (Hridi) Barua — My Portfolio</p>
+        <p id="boot-status" style="font-size:13px;color:#E2D4F0;margin:0;">Loading portfolio...</p>
+        <noscript>
+          <p style="font-size:13px;color:#F472B6;margin-top:12px;">JavaScript is required to view this portfolio.</p>
+        </noscript>
+      </div>
+    </div>
+    <script>
+      window.setTimeout(function () {
+        var status = document.getElementById('boot-status');
+        if (status) {
+          status.textContent = 'Still loading—if this screen persists, hard-refresh the page or enable cookies/JavaScript for this preview.';
+        }
+      }, 4500);
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
