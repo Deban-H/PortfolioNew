@@ -554,7 +554,7 @@ export const ResearchAndLabs: React.FC<ResearchAndLabsProps> = ({
           <div className="rounded-xl border border-[#442366] bg-[#1B0F2E] p-6 lg:col-span-6">
             <div className="flex items-center justify-between gap-2">
               <div>
-                <p className="font-mono text-xs font-medium text-[#F472B6]">LIVE SIMULATION 02 · IEEE UNDER REVIEW</p>
+                <p className="font-mono text-xs font-medium text-[#F472B6]">LIVE SIMULATION 02 · Accepted IEEE Paper</p>
                 <h3 className="mt-1 font-serif text-xl font-semibold text-white">
                   DEBANAS 7-Layer LLM Verification Gauntlet
                 </h3>
