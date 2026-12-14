@@ -341,7 +341,7 @@ export const DollJourneyHub: React.FC<DollJourneyHubProps> = ({
                       </div>
                       <div className="rounded-xl border border-[#442366] bg-[#130921] p-4">
                         <p className="font-mono text-xl font-semibold text-[#C084FC] tabular-nums">5 Papers</p>
-                        <p className="mt-1 text-xs text-[#C4A8DF]">First-Author AI Research</p>
+                        <p className="mt-1 text-xs text-[#C4A8DF]">First-Author 5 Research Papers including both conference and Journal papers</p>
                       </div>
                       <div className="rounded-xl border border-[#442366] bg-[#130921] p-4">
                         <p className="font-mono text-xl font-semibold text-[#FDE68A] tabular-nums">16 Feb 2026</p>
@@ -350,6 +350,10 @@ export const DollJourneyHub: React.FC<DollJourneyHubProps> = ({
                       <div className="rounded-xl border border-[#442366] bg-[#130921] p-4">
                         <p className="font-mono text-xl font-semibold text-emerald-400 tabular-nums">3 Games</p>
                         <p className="mt-1 text-xs text-[#C4A8DF]">Playable Live Inside Site</p>
+                      </div>
+                      <div className="rounded-xl border border-[#442366] bg-[#130921] p-4">
+                        <p className="font-mono text-xl font-semibold text-emerald-400 tabular-nums">3 internships</p>
+                        <p className="mt-1 text-xs text-[#C4A8DF]">Internships across AI, Data Science and Web Development</p>
                       </div>
                     </div>
                   </div>
