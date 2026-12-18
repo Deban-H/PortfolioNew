@@ -281,15 +281,7 @@ export const FullAcademicLedger: React.FC = () => {
                   <span>Original Portfolio</span>
                   <ExternalLink className="h-3 w-3" aria-hidden="true" />
                 </a>
-                <a
-                  href={PROFILE.links.simplePortfolio}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 rounded-lg border border-[#4C2A70] bg-[#130921] px-3.5 py-2 text-xs font-semibold text-[#FDF4FF] hover:border-[#F472B6] hover:text-[#F472B6]"
-                >
-                  <span>Simple Portfolio</span>
-                  <ExternalLink className="h-3 w-3" aria-hidden="true" />
-                </a>
+                
               </div>
             </div>
           </div>
