@@ -102,7 +102,7 @@ export const PROFILE = {
     linkedin: 'https://www.linkedin.com/in/debanjana-barua-84a2b5365/',
     github: 'https://github.com/Deban-H',
     originalPortfolio: 'https://debanjana-portfolio.netlify.app/portfolio.html',
-    simplePortfolio: 'https://porfolio-debanjana.my.canva.site/',
+    
   },
   portraitImage: '/assets/aistudio/pf4_a6877a85.jpg',
   patentImage: '/src/assets/images/patent_hub_isometric_1797255349725.jpg',
